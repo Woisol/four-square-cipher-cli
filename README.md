@@ -13,4 +13,4 @@ Options: `--alphabet` (exactly 25 unique uppercase A-Z letters), `--alphabet-rul
 
 First use creates `~/.config/four-square-cipher-cli/config.json` with `{ "alphabet": "", "alphabet-rule": "merge:OQ", "filler": "X" }`.
 
-Node.js 20+ and pnpm required. Run `pnpm check`. Push a `v*` tag to publish after adding `NODE_AUTH_TOKEN` to GitHub Actions secrets.
+Node.js 20+ and pnpm required. Run `pnpm check` for tests, type-checking, and a Rolldown CLI bundle (`dist/cli.js`). The published tarball includes the executable and its `bin` mapping. Push a `v*` tag to publish after adding `NODE_AUTH_TOKEN` to GitHub Actions secrets.
