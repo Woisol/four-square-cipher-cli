@@ -3,17 +3,34 @@
   "version": "1.0.0",
   "description": "A configurable four-square cipher CLI",
   "type": "module",
-  "bin": { "four-square-cipher": "dist/cli.js" },
-  "files": ["dist/cli.js", "README.md", "LICENSE"],
-  "publishConfig": { "access": "public" },
+  "bin": {
+    "four-square-cipher": "dist/cli.js"
+  },
+  "files": [
+    "dist/cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
-    "build": "rolldown -c rolldown.config.ts",
+    "build": "rolldown -c rolldown.config.ts && node scripts/set-executable.mjs",
     "test": "tsx --test src/*.test.ts",
     "check": "pnpm test && pnpm exec tsc --noEmit -p tsconfig.json && pnpm build",
     "prepublishOnly": "pnpm check"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "packageManager": "pnpm@12.18.0",
-  "dependencies": { "commander": "^14.0.0" },
-  "devDependencies": { "@types/node": "^24.0.0", "rolldown": "^1.0.0-beta.0", "tsx": "^4.20.0", "typescript": "^5.9.0" }
+  "dependencies": {
+    "commander": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "rolldown": "^1.0.0-beta.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
 }

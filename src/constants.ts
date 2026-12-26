@@ -1,6 +1,6 @@
 export const DEFAULT_RULE = "merge:OQ" as const;
 export const DEFAULT_FILLER = "X";
-export const DEFAULT_ALPHABET = "ABCDEFGHIKLMNOPRSTUVWXYZ";
+export const DEFAULT_ALPHABET = "ABCDEFGHIJKLMNOPRSTUVWXYZ";
 export const CONFIG_DIR = ".config/four-square-cipher-cli";
 export const CONFIG_FILE = "config.json";
 export const ALPHABET_RULES = ["merge:OQ", "merge:IJ"] as const;

@@ -10,7 +10,7 @@
 ## 既有行为
 - 尚无实现、README、测试框架或 package.json；需求定义新项目的完整初始行为。
 - 四方密码使用四个 5×5 方阵：两个固定基准方阵和两个密钥方阵；编码/解码按成对字母的矩形坐标替换。
-- alphabet-rule 使用 enum merge:OQ 或 merge:IJ，分别合并 O/Q、I/J；默认有效字母表为 ABCDEFGHIKLMNOPRSTUVWXYZ（省略 Q）。自定义 alphabet 非空时直接定义有效 25 字母集合，完全覆盖 merge rule。
+- alphabet-rule 使用 enum merge:OQ 或 merge:IJ，分别合并 O/Q、I/J；默认有效字母表为 ABCDEFGHIJKLMNOPRSTUVWXYZ（省略 Q）。自定义 alphabet 非空时直接定义有效 25 字母集合，完全覆盖 merge rule。
 
 ## 约束
 - CLI 使用 Commander，提供 enc、dec 两个子命令；支持 --key1、--key2，或重复两次 -k/--key（按输入顺序作为 key1、key2）。
